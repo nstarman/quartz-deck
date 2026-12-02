@@ -14,4 +14,6 @@ tests/**/*_files/
 # qd temp/preview files
 .*.qd-tmp-*
 *.qd-preview.qmd
+*.qd-preview_files/
 *.qd-check.qmd
+*.qd-check_files/
